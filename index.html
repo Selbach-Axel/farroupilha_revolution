@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="medias/bandeira_rs.png" type="image/x-icon" />
+    <title>Revolução Farroupilha: História e Tradição Gaúcha</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display:wght@700&display=swap');
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #f8f4e9;
+            color: #2c3e50;
+        }
+        
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('medias/acampamento_sapiranga.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .title-font {
+            font-family: 'Playfair Display', serif;
+        }
+        
+        .divider {
+            height: 4px;
+            background: linear-gradient(90deg, #8B0000, #FFD700);
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        
+        .piquete-card {
+            transition: all 0.3s ease;
+        }
+        
+        .piquete-card:hover {
+            transform: scale(1.03);
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="bg-white shadow-lg">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center space-x-4">
+                    <img src="medias/bandeira_rs.png" alt="Bandeira Farroupilha" class="h-12 rounded-full">
+                    <span class="title-font text-xl text-red-800">20 de Setembro</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#historia" class="text-gray-800 hover:text-red-700">História</a>
+                    <a href="#curiosidades" class="text-gray-800 hover:text-red-700">Curiosidades</a>
+                    <a href="#cidades" class="text-gray-800 hover:text-red-700">Cidades</a>
+                    <a href="#piquetes" class="text-gray-800 hover:text-red-700">Piquetes</a>
+                </div>
+                <div class="md:hidden">
+                    <i data-feather="menu"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero text-white py-20 px-4 text-center">
+        <h1 class="title-font text-4xl md:text-6xl mb-6">Revolução Farroupilha</h1>
+        <p class="text-xl md:text-2xl mb-8 max-w-2xl mx-auto">A epopeia gaúcha que marcou a história do Rio Grande do Sul</p>
+        <a href="#historia" class="bg-red-700 hover:bg-red-800 text-white font-bold py-3 px-6 rounded-full inline-flex items-center">
+            <span>Conheça a História</span>
+            <i data-feather="arrow-down" class="ml-2"></i>
+        </a>
+    </section>
+
+    <!-- História Section -->
+    <section id="historia" class="py-16 px-4 max-w-6xl mx-auto">
+        <h2 class="title-font text-3xl md:text-4xl text-center mb-12 text-red-800">A História da Revolução</h2>
+        <div class="divider w-24 mx-auto mb-12"></div>
+        
+        <div class="flex flex-col md:flex-row items-center gap-8">
+            <div class="md:w-1/2">
+                <img src="medias/batalha_farrapos.png" alt="Batalha Farroupilha" class="rounded-lg shadow-xl w-full">
+            </div>
+            <div class="md:w-1/2">
+                <p class="mb-4 text-lg">A Revolução Farroupilha, também conhecida como Guerra dos Farrapos, foi o mais longo movimento de revoltas civis da história do Brasil, durando de 1835 a 1845.</p>
+                <p class="mb-4 text-lg">Iniciada em 20 de setembro de 1835, foi liderada pela classe dominante gaúcha, formada por fazendeiros de gado, que estavam insatisfeitos com os altos impostos cobrados pelo governo imperial sobre o charque, o couro, o sebo e a graxa.</p>
+                <p class="text-lg">O movimento proclamou a República Rio-Grandense e chegou a expandir-se para Santa Catarina, proclamando a República Juliana. A paz foi assinada em 1845 com o Tratado de Poncho Verde.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Curiosidades Section -->
+    <section id="curiosidades" class="py-16 bg-red-50">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="title-font text-3xl md:text-4xl text-center mb-12 text-red-800">Curiosidades Farroupilhas</h2>
+            <div class="divider w-24 mx-auto mb-12"></div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Curiosidade 1 -->
+                <div class="bg-white p-6 rounded-lg shadow-md card-hover transition-all duration-300">
+                    <div class="h-48 overflow-hidden rounded-t-lg mb-4">
+                        <img src="medias/bento_gonçalves.jpg" alt="Bento Gonçalves" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="title-font text-xl text-red-800 mb-2">Bento Gonçalves</h3>
+                    <p>O principal líder farroupilha foi preso e enviado para a Bahia, mas conseguiu fugir nadando de um navio para outro e retornou ao Rio Grande do Sul para continuar a luta.</p>
+                </div>
+                
+                <!-- Curiosidade 2 -->
+                <div class="bg-white p-6 rounded-lg shadow-md card-hover transition-all duration-300">
+                    <div class="h-48 overflow-hidden rounded-t-lg mb-4">
+                        <img src="medias/República Juliana.jpg" alt="República Juliana" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="title-font text-xl text-red-800 mb-2">República Juliana</h3>
+                    <p>Os farroupilhas chegaram a proclamar uma república em Santa Catarina, com capital em Laguna, que durou apenas 4 meses antes de ser derrotada pelas tropas imperiais.</p>
+                </div>
+                
+                <!-- Curiosidade 3 -->
+                <div class="bg-white p-6 rounded-lg shadow-md card-hover transition-all duration-300">
+                    <div class="h-48 overflow-hidden rounded-t-lg mb-4">
+                        <img src="medias/lanceiros_negros.png" alt="Negros na Revolução" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="title-font text-xl text-red-800 mb-2">Os Lanceiros Negros</h3>
+                    <p>Os farroupilhas alforriaram escravos para lutar em sua cavalaria. Estes formaram os famosos "Lanceiros Negros", que foram traídos e massacrados na Batalha de Porongos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cidades Section -->
+    <section id="cidades" class="py-16">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="title-font text-3xl md:text-4xl text-center mb-12 text-red-800">Cidades que Preservam a Tradição</h2>
+            <div class="divider w-24 mx-auto mb-12"></div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Porto Alegre -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-lg piquete-card">
+                    <div class="h-64 overflow-hidden">
+                        <img src="medias/acampamento_poa.jfif" alt="Porto Alegre" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="title-font text-2xl text-red-800 mb-2">Porto Alegre</h3>
+                        <p class="mb-4">Capital do Rio Grande do Sul, foi palco de importantes eventos da Revolução Farroupilha. Hoje abriga o Acampamento Farroupilha no Parque Maurício Sirotsky Sobrinho (Harmonia), com centenas de piquetes.</p>
+                        <div class="flex items-center text-yellow-700">
+                            <i data-feather="star" class="mr-1"></i>
+                            <i data-feather="star" class="mr-1"></i>
+                            <i data-feather="star" class="mr-1"></i>
+                            <i data-feather="star" class="mr-1"></i>
+                            <i data-feather="star" class="mr-1"></i>
+                            <span class="ml-2 text-gray-700">Principal evento do estado</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Sapiranga -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-lg piquete-card">
+                    <div class="h-64 overflow-hidden">
+                        <img src="medias/acampamento_sapiranga.jpg" alt="Sapiranga" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="title-font text-2xl text-red-800 mb-2">Sapiranga</h3>
+                        <p class="mb-4">Conhecida como a "Capital Nacional do Chimarrão", Sapiranga mantém viva a tradição gaúcha com seu famoso Acampamento Farroupilha, que recebe milhares de visitantes durante a Semana Farroupilha.</p>
+                        <div class="flex items-center text-yellow-700">
+                            <i data-feather="star" class="mr-1"></i>
+                            <i data-feather="star" class="mr-1"></i>
+                            <i data-feather="star" class="mr-1"></i>
+                            <i data-feather="star" class="mr-1"></i>
+                            <i data-feather="star" class="mr-1"></i>
+                            <span class="ml-2 text-gray-700">Tradição reconhecida nacionalmente</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Piquetes Section -->
+    <section id="piquetes" class="py-16 bg-gray-100">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="title-font text-3xl md:text-4xl text-center mb-12 text-red-800">Piquetes Gaúchos</h2>
+            <div class="divider w-24 mx-auto mb-12"></div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Piquete 1 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-md piquete-card">
+                    <div class="h-48 overflow-hidden">
+                        <img src="medias/pqt_tradicional.jpg" alt="Piquete Tradicional" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="title-font text-xl text-red-800 mb-2">Piquete Tradicional</h3>
+                        <p class="mb-4">Espaço que recria o ambiente das estâncias gaúchas, com churrasco, chimarrão, música e danças típicas.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-gray-700"><i data-feather="map-pin" class="mr-1 inline"></i> Porto Alegre</span>
+                            <span class="bg-red-100 text-red-800 px-3 py-1 rounded-full text-sm">Ativo</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Piquete 2 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-md piquete-card">
+                    <div class="h-48 overflow-hidden">
+                        <img src="medias/pqt_cultural.jpg" alt="Piquete Cultural" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="title-font text-xl text-red-800 mb-2">Piquete Cultural</h3>
+                        <p class="mb-4">Focado na preservação das tradições, com apresentações de dança, música e contação de causos.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-gray-700"><i data-feather="map-pin" class="mr-1 inline"></i> Sapiranga</span>
+                            <span class="bg-red-100 text-red-800 px-3 py-1 rounded-full text-sm">Ativo</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Piquete 3 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-md piquete-card">
+                    <div class="h-48 overflow-hidden">
+                        <img src="medias/pqt_historico.jpg" alt="Piquete Histórico" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="title-font text-xl text-red-800 mb-2">Piquete Histórico</h3>
+                        <p class="mb-4">Reconstituição de acampamentos farroupilhas com trajes e equipamentos da época da Revolução.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-gray-700"><i data-feather="map-pin" class="mr-1 inline"></i> Várias cidades</span>
+                            <span class="bg-red-100 text-red-800 px-3 py-1 rounded-full text-sm">Ativo</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-16 bg-red-800 text-white text-center">
+        <div class="max-w-4xl mx-auto px-4">
+            <h2 class="title-font text-3xl md:text-4xl mb-6">Vivencie a Tradição Gaúcha</h2>
+            <p class="text-xl mb-8">Visite um acampamento farroupilha durante a Semana Farroupilha e experimente a autêntica cultura gaúcha.</p>
+            <a href="#piquetes" class="bg-white hover:bg-gray-100 text-red-800 font-bold py-3 px-8 rounded-full inline-flex items-center">
+                <span>Encontrar Piquetes</span>
+                <i data-feather="arrow-right" class="ml-2"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="title-font text-xl mb-4">Revolução Farroupilha</h3>
+                    <p class="mb-4">Preservando a história e tradições do povo gaúcho desde 1835.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="hover:text-red-500"><i data-feather="facebook"></i></a>
+                        <a href="#" class="hover:text-red-500"><i data-feather="instagram"></i></a>
+                        <a href="#" class="hover:text-red-500"><i data-feather="twitter"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="title-font text-xl mb-4">Links Úteis</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#historia" class="hover:text-red-500">História</a></li>
+                        <li><a href="#curiosidades" class="hover:text-red-500">Curiosidades</a></li>
+                        <li><a href="#cidades" class="hover:text-red-500">Cidades</a></li>
+                        <li><a href="#piquetes" class="hover:text-red-500">Piquetes</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="title-font text-xl mb-4">Contato</h3>
+                    <p class="mb-2"><i data-feather="mail" class="mr-2 inline"></i> contato@farroupilha.com.br</p>
+                    <p><i data-feather="phone" class="mr-2 inline"></i> (51) 1234-5678</p>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center">
+                <p>&copy; 2023 Revolução Farroupilha - Todos os direitos reservados</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        feather.replace();
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
